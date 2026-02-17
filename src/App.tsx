@@ -7,6 +7,9 @@ function App() {
  <h2>LAB -1</h2>
  <p>Ad Soyad: [Sude Demir]</p>
  <p>Ogrenci No: [235541009]</p>
+ <p>Hobilerim</p>
+ <p> Yazılım Mühendisliği</p>
+ <p>aslkdha</p>
 </div>
 )
  }
