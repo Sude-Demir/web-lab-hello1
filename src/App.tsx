@@ -9,7 +9,7 @@ function App() {
  <p>Ogrenci No: [235541009]</p>
  <p>Hobilerim</p>
  <p> Yazılım Mühendisliği</p>
- <p>aslkdha</p>
+ <p>aslkdhaa</p>
 </div>
 )
  }
